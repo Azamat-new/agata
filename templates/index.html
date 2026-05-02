@@ -1,0 +1,125 @@
+<!--&lt;!&ndash;<!DOCTYPE html>&ndash;&gt;-->
+<!--&lt;!&ndash;<html lang="ru">&ndash;&gt;-->
+<!--&lt;!&ndash;<head>&ndash;&gt;-->
+<!--&lt;!&ndash;    <meta charset="UTF-8">&ndash;&gt;-->
+<!--&lt;!&ndash;    <title>Садик.kg</title>&ndash;&gt;-->
+<!--&lt;!&ndash;    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">&ndash;&gt;-->
+<!--&lt;!&ndash;    <link rel="stylesheet" href="/static/style.css">&ndash;&gt;-->
+<!--&lt;!&ndash;</head>&ndash;&gt;-->
+<!--&lt;!&ndash;<body>&ndash;&gt;-->
+<!--&lt;!&ndash;<div class="header">&ndash;&gt;-->
+<!--&lt;!&ndash;    <div class="logo">🏠 Садик.kg</div>&ndash;&gt;-->
+<!--&lt;!&ndash;    <div class="nav">&ndash;&gt;-->
+<!--&lt;!&ndash;        <a href="/">Главная</a>&ndash;&gt;-->
+<!--&lt;!&ndash;        <a href="/about">О проекте</a>&ndash;&gt;-->
+<!--&lt;!&ndash;        <a href="/contacts">Контакты</a>&ndash;&gt;-->
+<!--&lt;!&ndash;        <a href="/login">Войти</a>&ndash;&gt;-->
+<!--&lt;!&ndash;        <a href="/register">Регистрация</a>&ndash;&gt;-->
+<!--&lt;!&ndash;    </div>&ndash;&gt;-->
+<!--&lt;!&ndash;</div>&ndash;&gt;-->
+<!--&lt;!&ndash;<div class="subtitle">Найди лучший детский сад рядом с домом</div>&ndash;&gt;-->
+<!--&lt;!&ndash;<div class="filters">&ndash;&gt;-->
+<!--&lt;!&ndash;    <input type="text" id="districtInput" placeholder="Район">&ndash;&gt;-->
+<!--&lt;!&ndash;    <input type="number" id="priceInput" placeholder="Макс. цена">&ndash;&gt;-->
+<!--&lt;!&ndash;    <button onclick="searchSadiki()">🔍 Найти</button>&ndash;&gt;-->
+<!--&lt;!&ndash;    <button onclick="resetFilters()">🔄 Сбросить</button>&ndash;&gt;-->
+<!--&lt;!&ndash;</div>&ndash;&gt;-->
+<!--&lt;!&ndash;<div class="main-container">&ndash;&gt;-->
+<!--&lt;!&ndash;    <div id="map"></div>&ndash;&gt;-->
+<!--&lt;!&ndash;    <div class="sadiki-list" id="sadikiList"></div>&ndash;&gt;-->
+<!--&lt;!&ndash;</div>&ndash;&gt;-->
+<!--&lt;!&ndash;<div class="footer">© 2025 Садик.kg</div>&ndash;&gt;-->
+<!--&lt;!&ndash;<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>&ndash;&gt;-->
+<!--&lt;!&ndash;<script src="/static/script.js"></script>&ndash;&gt;-->
+<!--&lt;!&ndash;</body>&ndash;&gt;-->
+<!--&lt;!&ndash;</html>&ndash;&gt;-->
+<!--<!DOCTYPE html>-->
+<!--<html lang="ru">-->
+<!--<head>-->
+<!--    <meta charset="UTF-8">-->
+<!--    <title>Садик.kg</title>-->
+<!--    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">-->
+<!--    <link rel="stylesheet" href="/static/style.css">-->
+<!--</head>-->
+<!--<body>-->
+<!--<div class="header">-->
+<!--    <div class="logo">🏠 Садик.kg</div>-->
+<!--    <div class="nav">-->
+<!--        <a href="/">Главная</a>-->
+<!--        <a href="/about">О проекте</a>-->
+<!--        <a href="/contacts">Контакты</a>-->
+<!--        <a href="/login">Войти</a>-->
+<!--        <a href="/register">Регистрация</a>-->
+<!--    </div>-->
+<!--</div>-->
+<!--<div class="subtitle">Найди лучший детский сад рядом с домом</div>-->
+<!--<div class="filters">-->
+<!--    <input type="text" id="districtInput" placeholder="Район">-->
+<!--    <input type="number" id="priceInput" placeholder="Макс. цена">-->
+<!--    <button onclick="searchSadiki()">🔍 Найти</button>-->
+<!--    <button onclick="resetFilters()">🔄 Сбросить</button>-->
+<!--</div>-->
+<!--<div class="main-container">-->
+<!--    <div id="map"></div>-->
+<!--    <div class="sadiki-list" id="sadikiList"></div>-->
+<!--</div>-->
+<!--<div class="footer">© 2026 Садик.kg</div>-->
+<!--<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>-->
+<!--<script src="/static/script.js"></script>-->
+<!--</body>-->
+<!--</html>-->
+<!DOCTYPE
+        <!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Садик.kg</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="header">
+    <div class="logo">🏠 Садик.kg</div>
+    <div class="nav">
+        <a href="/">Главная</a>
+        <a href="/about">О проекте</a>
+        <a href="/contacts">Контакты</a>
+        <a href="/login">Войти</a>
+        <a href="/register">Регистрация</a>
+    </div>
+</div>
+
+<div class="subtitle">Найди лучший детский сад рядом с домом</div>
+
+<div class="filters">
+    <input type="text" id="districtInput" placeholder="Район">
+    <input type="number" id="priceInput" placeholder="Макс. цена">
+    <button onclick="searchSadiki()">🔍 Найти</button>
+    <button onclick="resetFilters()">🔄 Сбросить</button>
+</div>
+
+<div class="main-container">
+    <div id="map"></div>
+    <div class="sadiki-list" id="sadikiList"></div>
+</div>
+
+<!-- Модальное окно бронирования -->
+<div id="bronModal" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.5);z-index:9999;justify-content:center;align-items:center;">
+    <div style="background:white;padding:30px;border-radius:14px;width:400px;">
+        <h2>📝 Забронировать место</h2>
+        <p id="bronSadikName"></p>
+        <input id="bronName" placeholder="Ваше имя" style="width:100%;padding:10px;margin:8px 0;border:2px solid #ddd;border-radius:8px;">
+        <input id="bronPhone" placeholder="Телефон" style="width:100%;padding:10px;margin:8px 0;border:2px solid #ddd;border-radius:8px;">
+        <input id="bronChild" placeholder="Имя ребёнка" style="width:100%;padding:10px;margin:8px 0;border:2px solid #ddd;border-radius:8px;">
+        <button onclick="submitBron()" style="width:100%;padding:12px;background:#FF6B6B;color:white;border:none;border-radius:8px;font-size:16px;cursor:pointer;">✅ Подтвердить бронь</button>
+        <button onclick="closeBron()" style="width:100%;padding:10px;margin-top:5px;background:#ccc;border:none;border-radius:8px;cursor:pointer;">Отмена</button>
+    </div>
+</div>
+
+<div class="footer">© 2026 Садик.kg</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="/static/script.js"></script>
+</body>
+</html>
